@@ -53,18 +53,9 @@ Featuring:
   ```shell
   ./install.sh
   ```
-4. Reload SHELL:
+4. Run `zsh`
 
-  ```shell
-  exec zsh
-  ```
-  Or
-  ```shell
-  source ~/.zshrc
-  ```
-  *Or close and reopen your Terminal.*
-
-**Note:** After migrating to **PowerLevel10K**, a wizard will appear with steps to customize your new environment. Please make your selections according to your preferences.
+**Note:** After ng `zsh`, **PowerLevel10K** wizard will appear with steps to customize your new environment. Please make your selections according to your preferences.
 
 ## Set ZSH as Default Shell
 
@@ -80,6 +71,10 @@ To ensure that ZSH is set as your default shell, follow the instructions below.
 chsh -s $(which zsh)
 ```
 
+```shell
+exec zsh
+```
+
 ## References
 
 * [ZSH](https://wiki.zshell.dev/docs/code)
@@ -89,4 +84,5 @@ chsh -s $(which zsh)
 
 ## Author: Alex Mendes
 
-<https://www.linkedin.com/in/mendesalex>
+<https://alexolinux.com>
+
