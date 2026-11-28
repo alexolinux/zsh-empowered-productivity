@@ -55,7 +55,7 @@ Featuring:
   ```
 4. Run `zsh`
 
-**Note:** After ng `zsh`, **PowerLevel10K** wizard will appear with steps to customize your new environment. Please make your selections according to your preferences.
+**Note:** After running `zsh`, **PowerLevel10K** wizard will appear with steps to customize your new environment. Please make your selections according to your preferences.
 
 ## Set ZSH as Default Shell
 
